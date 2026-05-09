@@ -20,7 +20,7 @@ const defaultForm = {
   window_size: 12,
   future_weeks: 8,
   model: 'lstm',
-  epochs: 100,
+  epochs: 20,
   learning_rate: 0.001,
   arima_p: 1,
   arima_d: 1,
@@ -33,7 +33,7 @@ const defaultForm = {
   lb_bottom_k: 5,
   lb_max_stores: 0,
   lb_min_points: 80,
-  lb_epochs: 50
+  lb_epochs: 5
 }
 
 function mergeSeries(history = [], forecast = []) {

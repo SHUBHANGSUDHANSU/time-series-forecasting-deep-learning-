@@ -21,7 +21,7 @@ class ForecastRequest(BaseModel):
     window_size: int = 12
     future_weeks: int = 8
     model: str = "lstm"  # lstm | gru | arima
-    epochs: int = 100
+    epochs: int = 20
     learning_rate: float = 0.001
     arima_p: int = 1
     arima_d: int = 1
@@ -34,7 +34,7 @@ class BacktestRequest(BaseModel):
     dept_id: int = 1
     model: str = "lstm"  # lstm | gru | arima
     window_size: int = 12
-    epochs: int = 100
+    epochs: int = 10
     learning_rate: float = 0.001
     n_splits: int = 5
     test_size: int = 8
@@ -49,7 +49,7 @@ class LeaderboardRequest(BaseModel):
     csv_path: str = "data/raw/walmart_sales.csv"
     model: str = "arima"  # arima | lstm | gru
     window_size: int = 12
-    epochs: int = 50
+    epochs: int = 5
     learning_rate: float = 0.001
     n_splits: int = 5
     test_size: int = 8
@@ -78,6 +78,11 @@ app.add_middleware(
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+
+@app.get("/")
+def root():
+    return {"status": "ok", "service": "Sales Forecast API"}
 
 
 @app.post("/forecast")
