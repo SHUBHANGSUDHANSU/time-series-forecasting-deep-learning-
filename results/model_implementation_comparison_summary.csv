@@ -1,0 +1,4 @@
+Model,MAE,RMSE,WMAPE (%),Business Interpretation
+LSTM,1486.31396484375,2415.849643500191,8.145278253283065,"On average, LSTM predictions deviate by approximately 1486.31 weekly sales units, which is about 8.15% of actual sales volume."
+GRU,2367.503662109375,3782.6443131756387,12.97436303487472,"On average, GRU predictions deviate by approximately 2367.50 weekly sales units, which is about 12.97% of actual sales volume."
+ARIMA,6642.24213476865,7474.922183584353,35.386612435116135,"On average, ARIMA predictions deviate by approximately 6642.24 weekly sales units, which is about 35.39% of actual sales volume."

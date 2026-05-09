@@ -1,0 +1,75 @@
+Loading and preprocessing data...
+Train samples: 104, Test samples: 27
+Total budget: 60.00 min (30.00 min per model).
+Starting LSTM timed training...
+[LSTM] epoch=20615 loss=0.000025 elapsed=1.0m remaining=29.0m
+[LSTM] epoch=42180 loss=0.000003 elapsed=2.0m remaining=28.0m
+[LSTM] epoch=63998 loss=0.000000 elapsed=3.0m remaining=27.0m
+[LSTM] epoch=83888 loss=0.000000 elapsed=4.0m remaining=26.0m
+[LSTM] epoch=105431 loss=0.000000 elapsed=5.0m remaining=25.0m
+[LSTM] epoch=127113 loss=0.000000 elapsed=6.0m remaining=24.0m
+[LSTM] epoch=147056 loss=0.000000 elapsed=7.0m remaining=23.0m
+[LSTM] epoch=168867 loss=0.000000 elapsed=8.0m remaining=22.0m
+[LSTM] epoch=191210 loss=0.000000 elapsed=9.0m remaining=21.0m
+[LSTM] epoch=212838 loss=0.000000 elapsed=10.0m remaining=20.0m
+[LSTM] epoch=234121 loss=0.000000 elapsed=11.0m remaining=19.0m
+[LSTM] epoch=255374 loss=0.000000 elapsed=12.0m remaining=18.0m
+[LSTM] epoch=276436 loss=0.000000 elapsed=13.0m remaining=17.0m
+[LSTM] epoch=298207 loss=0.000000 elapsed=14.0m remaining=16.0m
+[LSTM] epoch=320079 loss=0.000000 elapsed=15.0m remaining=15.0m
+[LSTM] epoch=342546 loss=0.000000 elapsed=16.0m remaining=14.0m
+[LSTM] epoch=365082 loss=0.000000 elapsed=17.0m remaining=13.0m
+[LSTM] epoch=387693 loss=0.000000 elapsed=18.0m remaining=12.0m
+[LSTM] epoch=410291 loss=0.000000 elapsed=19.0m remaining=11.0m
+[LSTM] epoch=432048 loss=0.000000 elapsed=20.0m remaining=10.0m
+[LSTM] epoch=453876 loss=0.000000 elapsed=21.0m remaining=9.0m
+[LSTM] epoch=475850 loss=0.000000 elapsed=22.0m remaining=8.0m
+[LSTM] epoch=498104 loss=0.000000 elapsed=23.0m remaining=7.0m
+[LSTM] epoch=520699 loss=0.000000 elapsed=24.0m remaining=6.0m
+[LSTM] epoch=542772 loss=0.000000 elapsed=25.0m remaining=5.0m
+[LSTM] epoch=564088 loss=0.000000 elapsed=26.0m remaining=4.0m
+[LSTM] epoch=584286 loss=0.000000 elapsed=27.0m remaining=3.0m
+[LSTM] epoch=603707 loss=0.000000 elapsed=28.0m remaining=2.0m
+[LSTM] epoch=624293 loss=0.000000 elapsed=29.0m remaining=1.0m
+[LSTM] epoch=645262 loss=0.000000 elapsed=30.0m remaining=0.0m
+LSTM done: epochs=645262, RMSE=1288.1274, MAE=1059.3057
+Starting GRU timed training...
+[GRU] epoch=23334 loss=0.000007 elapsed=1.0m remaining=29.0m
+[GRU] epoch=48896 loss=0.000004 elapsed=2.0m remaining=28.0m
+[GRU] epoch=73786 loss=0.000000 elapsed=3.0m remaining=27.0m
+[GRU] epoch=99041 loss=0.000000 elapsed=4.0m remaining=26.0m
+[GRU] epoch=123382 loss=0.000001 elapsed=5.0m remaining=25.0m
+[GRU] epoch=149503 loss=0.000000 elapsed=6.0m remaining=24.0m
+[GRU] epoch=175485 loss=0.000000 elapsed=7.0m remaining=23.0m
+[GRU] epoch=199851 loss=0.000000 elapsed=8.0m remaining=22.0m
+[GRU] epoch=223878 loss=0.000000 elapsed=9.0m remaining=21.0m
+[GRU] epoch=248476 loss=0.000000 elapsed=10.0m remaining=20.0m
+[GRU] epoch=274481 loss=0.000000 elapsed=11.0m remaining=19.0m
+[GRU] epoch=300366 loss=0.000000 elapsed=12.0m remaining=18.0m
+[GRU] epoch=324793 loss=0.000000 elapsed=13.0m remaining=17.0m
+[GRU] epoch=348557 loss=0.000000 elapsed=14.0m remaining=16.0m
+[GRU] epoch=371281 loss=0.000000 elapsed=15.0m remaining=15.0m
+[GRU] epoch=396941 loss=0.000000 elapsed=16.0m remaining=14.0m
+[GRU] epoch=421234 loss=0.000000 elapsed=17.0m remaining=13.0m
+[GRU] epoch=444447 loss=0.000000 elapsed=18.0m remaining=12.0m
+[GRU] epoch=469274 loss=0.000000 elapsed=19.0m remaining=11.0m
+[GRU] epoch=493790 loss=0.000000 elapsed=20.0m remaining=10.0m
+[GRU] epoch=518369 loss=0.000000 elapsed=21.0m remaining=9.0m
+[GRU] epoch=540962 loss=0.000000 elapsed=22.0m remaining=8.0m
+[GRU] epoch=561290 loss=0.000000 elapsed=23.0m remaining=7.0m
+[GRU] epoch=579666 loss=0.000000 elapsed=24.0m remaining=6.0m
+[GRU] epoch=604581 loss=0.000000 elapsed=25.0m remaining=5.0m
+[GRU] epoch=626009 loss=0.000000 elapsed=26.0m remaining=4.0m
+[GRU] epoch=650106 loss=0.000000 elapsed=27.0m remaining=3.0m
+[GRU] epoch=675404 loss=0.000000 elapsed=28.0m remaining=2.0m
+[GRU] epoch=699767 loss=0.000000 elapsed=29.0m remaining=1.0m
+[GRU] epoch=724472 loss=0.000000 elapsed=30.0m remaining=0.0m
+GRU done: epochs=724472, RMSE=1406.2402, MAE=1068.1129
+
+Final comparison:
+Model  Epochs_Trained  Train_Duration_Min        RMSE         MAE  Final_Train_Loss                  Model_Path
+ LSTM          645262           30.000030 1288.127371 1059.305664      2.413421e-08 models/lstm_timed_model.pth
+  GRU          724472           30.000043 1406.240156 1068.112915      5.923069e-08  models/gru_timed_model.pth
+
+Saved: results/lstm_gru_1h_comparison_20260312_164058.csv
+Saved: results/lstm_gru_1h_comparison_latest.csv
