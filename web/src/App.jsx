@@ -10,7 +10,7 @@ import {
   ResponsiveContainer
 } from 'recharts'
 
-const API_URL = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '')
+const API_URL = (import.meta.env.VITE_API_URL || '/api').trim().replace(/\/$/, '')
 
 const defaultForm = {
   dataset: 'walmart',
@@ -198,7 +198,7 @@ export default function App() {
     } catch (err) {
       const message = err?.message || 'Request failed'
       if (message.toLowerCase().includes('failed to fetch') || message.toLowerCase().includes('load failed')) {
-        setError(`Cannot reach API at ${API_URL}. Start backend: .venv/bin/python api.py`)
+        setError(`Cannot reach API at ${API_URL}. Check that the Render backend is live, then try again.`)
       } else {
         setError(message)
       }
@@ -249,7 +249,7 @@ export default function App() {
     } catch (err) {
       const message = err?.message || 'Request failed'
       if (message.toLowerCase().includes('failed to fetch') || message.toLowerCase().includes('load failed')) {
-        setError(`Cannot reach API at ${API_URL}. Start backend: .venv/bin/python api.py`)
+        setError(`Cannot reach API at ${API_URL}. Check that the Render backend is live, then try again.`)
       } else {
         setError(message)
       }
@@ -304,7 +304,7 @@ export default function App() {
     } catch (err) {
       const message = err?.message || 'Request failed'
       if (message.toLowerCase().includes('failed to fetch') || message.toLowerCase().includes('load failed')) {
-        setError(`Cannot reach API at ${API_URL}. Start backend: .venv/bin/python api.py`)
+        setError(`Cannot reach API at ${API_URL}. Check that the Render backend is live, then try again.`)
       } else {
         setError(message)
       }
