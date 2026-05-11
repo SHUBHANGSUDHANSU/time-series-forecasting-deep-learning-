@@ -1,5 +1,10 @@
 Time Series Forecasting Using Deep Learning
 
+Live Demo
+- Frontend: https://time-series-forecasting-deep-learning-e2z5ifcvm.vercel.app/
+- Backend API: https://ts-forecast-api.onrender.com
+- API Health: https://ts-forecast-api.onrender.com/health
+
 Deploy (Free): React + FastAPI
 
 Architecture
